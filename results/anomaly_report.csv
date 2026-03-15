@@ -1,0 +1,2 @@
+total_logs,total_anomalies,avg_rssi_anomaly,avg_throughput_anomaly,avg_packet_loss_anomaly,anomaly_percentage
+2000,60,-89.50938115928138,21.91009876220432,16.01816536752706,3.0
