@@ -180,8 +180,26 @@ Some possible extensions to this project include:
 * Building a real-time monitoring dashboard
 * Integrating alert systems for detected anomalies
 
+
 ---
 
 ## Author
 
 Student project developed to explore anomaly detection in network monitoring systems using Python and machine learning.
+
+---
+
+## Example Outputs
+
+### Throughput Anomaly Detection
+
+![Throughput Anomaly Plot](results/plots/anomaly_plot.png)
+
+### Feature Space Anomaly Visualization
+
+![Feature Space Anomalies](results/plots/feature_space_anomalies.png)
+
+### Network Monitoring Dashboard
+
+![Network Dashboard](results/plots/network_monitoring_dashboard.png)
+
