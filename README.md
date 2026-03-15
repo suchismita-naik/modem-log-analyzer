@@ -193,13 +193,19 @@ Student project developed to explore anomaly detection in network monitoring sys
 
 ### Throughput Anomaly Detection
 
-![Throughput Anomaly Plot](results/plots/anomaly_plot.png)
+<p align="center">
+  <img src="results/plots/anomaly_plot.png" width="700">
+</p>
 
 ### Feature Space Anomaly Visualization
 
-![Feature Space Anomalies](results/plots/feature_space_anomalies.png)
+<p align="center">
+  <img src="results/plots/feature_space_anomalies.png" width="700">
+</p>
 
 ### Network Monitoring Dashboard
 
-![Network Dashboard](results/plots/network_monitoring_dashboard.png)
+<p align="center">
+  <img src="results/plots/network_monitoring_dashboard.png" width="700">
+</p>
 
